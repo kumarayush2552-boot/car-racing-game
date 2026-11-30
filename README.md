@@ -1,10 +1,19 @@
 # Car Racing Game
 
-[![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Pygame](https://img.shields.io/badge/Pygame-2.6.1-0095D5?logo=python&logoColor=white)](https://www.pygame.org/)
-[![Docker](https://img.shields.io/badge/Docker-Container-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
-[![Pytest](https://img.shields.io/badge/Pytest-Testing-0A9EDC?logo=pytest&logoColor=white)](https://docs.pytest.org/)
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI-2088FF?logo=github-actions&logoColor=white)](https://github.com/features/actions)
+<div align="center">
+
+[![Python](https://skillicons.dev/icons?i=python&theme=dark)](https://www.python.org/)
+[![Docker](https://skillicons.dev/icons?i=docker&theme=dark)](https://www.docker.com/)
+[![GitHub Actions](https://skillicons.dev/icons?i=githubactions&theme=dark)](https://github.com/features/actions)
+[![GitHub](https://skillicons.dev/icons?i=github&theme=dark)](https://github.com/kumarayush2552-boot/car-racing-game)
+[![Linux](https://skillicons.dev/icons?i=linux&theme=dark)](https://www.linux.org/)
+[![VS Code](https://skillicons.dev/icons?i=vscode&theme=dark)](https://code.visualstudio.com/)
+
+[![Pygame](https://img.shields.io/badge/Pygame-2.6.1-FFD43B?style=for-the-badge&logo=python&logoColor=3776AB)](https://www.pygame.org/)
+[![Pytest](https://img.shields.io/badge/Pytest-8.4.2-00D1A0?style=for-the-badge&logo=pytest&logoColor=white)](https://docs.pytest.org/)
+[![setuptools](https://img.shields.io/badge/setuptools-PEP_517-4E9BCD?style=for-the-badge&logo=python&logoColor=white)](https://setuptools.pypa.io/)
+
+</div>
 
 A lightweight arcade racing game built with Python and Pygame. It includes keyboard controls, animated road movement, obstacles, collision detection, scoring, and progressively increasing difficulty.
 
